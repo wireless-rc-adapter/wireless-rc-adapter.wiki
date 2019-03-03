@@ -1,9 +1,9 @@
-Home
-Requirements
-Wiring
+1. Home
+2. Requirements
+3. Wiring
 * PWM protocol
 * PPM protocol
 * PCM protocol
 * SBUS protocol
-Manual
+4. Manual
 * Calibration
