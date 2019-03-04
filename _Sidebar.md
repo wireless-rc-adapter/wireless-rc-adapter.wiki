@@ -13,4 +13,4 @@
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Calibration &#8211; Wireless RC Adapter](calibration.png) [Calibration](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/manual#calibration)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Debug &#8211; Wireless RC Adapter](debug.png) [Debug](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/manual#debug)
 
-### ![Troubleshooting](troubleshoot.png) [Troubleshooting &#8211; Wireless RC Adapter](http://github.com/wireless-rc-adapter/wireless-rc-adapter/issues)
+### ![Troubleshooting &#8211; Wireless RC Adapter](troubleshoot.png) [Troubleshooting](http://github.com/wireless-rc-adapter/wireless-rc-adapter/issues)
