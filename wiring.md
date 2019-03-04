@@ -10,16 +10,12 @@ Currently Wireless RC Adapter supports 2 of most common protocols: PWM and PPM. 
 ![Wireless RC Adapter PPM schematics](https://raw.githubusercontent.com/wireless-rc-adapter/wireless-rc-adapter/master/wiring/wiring-promicro_ppm.png)
 > *** the USB plug is optional, only needed when the board cannot supply enough current to the receiver.
 
----
-
 ## Arduino Leonardo
 ### PWM (eg. Turnigy 9x/FlySky TH9x):
 ![Wireless RC Adapter PWM schematics](https://raw.githubusercontent.com/wireless-rc-adapter/wireless-rc-adapter/master/wiring/wiring-leonardo_pwm.png)
 
 ### PPM (eg. FlySky A8s/Turnigy iA6c):
 ![Wireless RC Adapter PPM schematics](https://raw.githubusercontent.com/wireless-rc-adapter/wireless-rc-adapter/master/wiring/wiring-leonardo_ppm.png)
-
----
 
 ## Arduino Micro
 ### PWM (eg. Turnigy 9x/FlySky TH9x):
