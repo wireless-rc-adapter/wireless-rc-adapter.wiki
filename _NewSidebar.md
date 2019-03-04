@@ -1,7 +1,6 @@
-
 ### ![Home](home.png) [Home](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/home)
 
-### ![Protocols](light.png) ~~Protocols~~
+
 
 ### ![Required](required.png) [Requirements](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/requirements)
 
