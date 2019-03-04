@@ -6,4 +6,4 @@ Currently Wireless RC Adapter supports 2 of most common protocols: PWM and PPM. 
 ## PPM
 
 
-> **🚧 More protocols are about to come soon! :cool: **
+> **🚧 More protocols are about to come soon!**
