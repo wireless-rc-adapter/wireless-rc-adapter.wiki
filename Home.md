@@ -1,5 +1,5 @@
-## Welcome to the Wiki pages of the Wireless RC Adapter
-![Wiki &#8211; Wireless RC Adapter](img/logo.png)
-All the necessary information and support to successfully build a version of the adapter are presented in this manual. Navigation between different topics is possible with the icon-menu on the right side.
+## Wireless RC Adapter Wiki
+
+Welcome to the wiki pages of the Wireless RC Adapter. All the necessary information and support to successfully build a version of the adapter are presented in this manual. Navigation between different topics is possible with the icon-menu on the right side.
 
 Please take the time to read the steps thoroughly, then once more before submitting issues ;)
