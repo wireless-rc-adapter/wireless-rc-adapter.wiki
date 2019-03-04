@@ -6,6 +6,8 @@
 
 ### ![Wiring Schematics &#8211; Wireless RC Adapter](wiring.png) [Wiring](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/wiring)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SparkFun Pro Micro &#8211; Wireless RC Adapter](sparkfun.gif) [Sparkfun Pro Micro](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/wiring#sparkfun-pro-micro)
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Arduino Leonardo &#8211; Wireless RC Adapter](arduino.gif) [Arduino Leonardo](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/wiring#arduino-leonardo)
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Arduino Micro &#8211; Wireless RC Adapter](arduino.gif) [Arduino Micro](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/wiring#arduino-micro)
 
 ### ![Installation &#8211; Wireless RC Adapter](setup.png) [Installation](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/installation)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Android Install &#8211; Wireless RC Adapter](android.png) [Android](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/installation#android)
