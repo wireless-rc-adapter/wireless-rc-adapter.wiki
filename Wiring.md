@@ -1,7 +1,7 @@
 Schematics for every supported boards and protocols. Always take good care of the wiring and +/- cables.
 Currently Wireless RC Adapter supports 2 of most common protocols: PWM and PPM. Both of them have the pros and contras, but for now i would suggest to choose PPM if the receiver supports it. Needs six-times less cables between the board and receiver.
 
-## Sparkfun Pro Micro (5v/16Mhz)
+## Sparkfun Pro Micro
 ### PWM (eg. Turnigy 9x/FlySky TH9x):
 ![Wireless RC Adapter PWM schematics](wiring/wiring-promicro_pwm.jpg)
 > *** the USB plug is optional, only needed when the board cannot supply enough current to the receiver.
