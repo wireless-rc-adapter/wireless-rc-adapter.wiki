@@ -4,9 +4,9 @@ Building the adapter and compiling the source-code needs only a compatible board
 
 ### List of compatibe boards:
 
-* ![Sparkfun](img/sparkfun.gif)[Sparkfun Pro Micro](https://www.sparkfun.com/products/12640) (5v/16Mhz)
-* ![Arduino](img/arduino.gif)[Arduino Leonardo](https://www.arduino.cc/en/Main/Arduino_BoardLeonardo)
-* ![Arduino](img/arduino.gif)[Arduino Micro](https://www.arduino.cc/en/Main/Arduino_BoardMicro)
+* ![Sparkfun](img/sparkfun.gif) [Sparkfun Pro Micro](https://www.sparkfun.com/products/12640) (5v/16Mhz)
+* ![Arduino](img/arduino.gif) [Arduino Leonardo](https://www.arduino.cc/en/Main/Arduino_BoardLeonardo)
+* ![Arduino](img/arduino.gif) [Arduino Micro](https://www.arduino.cc/en/Main/Arduino_BoardMicro)
 
  > In theory other 'Atmega 32u4' based boards can also work.
 
