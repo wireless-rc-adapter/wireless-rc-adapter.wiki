@@ -13,4 +13,4 @@ Pulse-position modulation is a form of signal modulation in which M message bits
 ###### *(source: [wikipedia](https://en.wikipedia.org/wiki/Pulse-position_modulation))*
 
 ---
-> **🚧 More protocols are about to come soon, like SBUS, IBUS, PCM, FHSS!**
+> **🚧 More protocols are about to come soon, like SBUS, IBUS, PCM, FHSS!** [![PayPal - The safer, easier way to pay online!](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=E5N2JXWXTS8MG&source=url)

@@ -27,3 +27,6 @@ Currently Wireless RC Adapter supports 2 of most common protocols: PWM and PPM. 
 
 ### [PPM](https://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/protocols#ppm) *(eg. FlySky A8s/Turnigy iA6c)*:
 ![Wireless RC Adapter PPM schematics](wiring/wiring-micro_ppm.jpg)
+
+---
+> **🚧 More compatible boards are about to come soon!** [![PayPal - The safer, easier way to pay online!](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=E5N2JXWXTS8MG&source=url)

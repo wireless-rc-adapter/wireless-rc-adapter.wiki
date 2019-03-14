@@ -10,10 +10,10 @@
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Arduino Micro &#8211; Wireless RC Adapter](img/arduino.gif) [Arduino Micro](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/wiring#arduino-micro)
 
 ### ![Installation &#8211; Wireless RC Adapter](img/setup.png) [Installation](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/installation)
-#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Android Install &#8211; Wireless RC Adapter](img/android.png) [Android](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/installation#android)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Windows Install &#8211; Wireless RC Adapter](img/windows.png) [Windows](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/installation#windows)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Mac Install &#8211; Wireless RC Adapter](img/mac.png) [Mac](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/installation#mac-os)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Linux Install &#8211; Wireless RC Adapter](img/linux.png) [Linux](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/installation#linux)
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Android Install &#8211; Wireless RC Adapter](img/android.png) [Android](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/installation#android)
 
 ### ![Manual &#8211; Wireless RC Adapter](img/manual.png) [Manual](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/manual)
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Calibration &#8211; Wireless RC Adapter](img/calibration.png) [Calibration](http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki/manual#calibration)
