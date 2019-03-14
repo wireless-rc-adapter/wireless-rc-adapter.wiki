@@ -19,7 +19,22 @@ Same goes with driver installation on Linux systems: quite easy and can be done 
 
  * ![Sparkfun](img/sparkfun.gif) **Sparkfun** boards on a Linux should [follow these steps](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/installing-mac--linux) here to get your Pro Micro ready-to-go on your computer. It includes installation in the *Arduino IDE* as well.
 
-## Android
-Connecting the Arduino to a mobile device needs a ```USB-OTG``` converter cable. In case you have to buy one for this purpose, then look for a ```USB OTG mini``` cable which plugs direct into the Arduino.
+ * ![Arduino](img/arduino.gif) **Arduino**
 
-Android system needs to be at least version 4.0+ (Ice Cream Sandwich) to have USB game-controller support. Besides these requirements, it should work out-of-the-box.
+## Android
+*Android* system needs to be at least version 4.0+ (*Ice Cream Sandwich*) to have USB game-controller support. Besides these requirements, it should work out-of-the-box.
+
+ * ![Sparkfun](img/sparkfun.gif) **Sparkfun** Plug & Play!
+ * ![Arduino](img/arduino.gif) **Arduino** Plug & Play!
+
+Connecting the *Arduino* to a mobile device needs a `USB-OTG` converter cable. In case you have to buy one for this purpose, then look for a `USB OTG mini` cable which plugs direct into the *Arduino*.
+
+
+## iOS
+> Work in progress...
+
+ * ![Sparkfun](img/sparkfun.gif) **Sparkfun** Just plug and let's see if its playing nice...
+ * ![Arduino](img/arduino.gif) **Arduino** Just plug and it should play nice...
+
+There is only a little and very mixed information about iOS compatibility and i also have no device to test with. Experiences and feedback is appreciated!
+In theory it should work nice with iOS just as it does on Android!
