@@ -1,7 +1,42 @@
-The Pro Micro boards usually have 2 leds side-by-side, which are sometimes labeled as the TX and RX. These are used to reflect the actual state of the adapter. On every startup flashing twice, then one of them is going of, the other one stays on. This means booted up successfully and ready to play. When both of them stays on, that means the adapter is in calibration mode.
+The adapter with the supported boards is working automatically, letting the user know when action required by the on-board led or leds. Flashing light(s) means calibration mode and continuously on light(s) means waiting on serial terminal (*but only in debug mode*). It is that simple.
 
 ## Calibration
-The device needs to be calibrated on first use and recommended to continue to do it regularly. It happens automatically when there is no data in the eeprom or it is not readable. Otherwise it must be powered on while pushing the button to get into ```Calibration-mode```. The process is the same as everywhere: ```sticks/pots/switches on all channels must be moved to their extents```. Preferably more than once and with ```steady, slow motion```. During calibration, both leds on a Pro Micro should be lit up. When there is enough calibration data it will store it in the eeprom and switch to Live-mode automatically. ```It is also possible to finish calibration and save values by pressing the button once```.
+On every startup it tries to load calibration data from the long-term memory and decides if those values are still correct or out of sync. The algorithm triggers a calibration automatically if necessary.
+Calibration can be triggered manually with powering the adapter while the `CAL_CHANNEL` is on full duty cycle. In other words the throttle must be up before start and it is automatically starts calibration on boot.
+When the device is in calibration mode, the leds are flashing steady on the board, and all the channel minimum and maximum values are getting recorded. During this time move all the configured sticks and pots/switches on the transmitter remote to its extents. After there is no more new min's or max's found the algorithm finishing the calibration within `CAL_TIMEOUT` by checking and saving the values in the long-term memory (eeprom). Leds are flashing twice and turns off, the adapter is now available as joystick on the device it is plugged in.
+
+## Configuration
+There is a few configuration options which can be set before compiling the source code and then it is hard-coded into the program of the microchip. In most cases there is no need to use them, default config is just fine for most setup.
+
+**Possible configuration options with description:**
+```
+// Configuration options
+//  (Wiki: http://github.com/wireless-rc-adapter/wireless-rc-adapter/wiki)
+
+// Input signal modulation (uncomment only one!)
+#define PWM_RECEIVER  // Enable Pulse Width Modulation receiver
+// #define PPM_RECEIVER  // Enable Pulse Position Modulation receiver
+
+//#define CHANNELS 4  // Override the default 6 channels (PPM max: 8, PWM max: 6)
+
+// Serial-Debug options for troubleshooting
+//#define SERIAL_DEBUG  // Enable Serial Debug by uncommenting this line
+//#define SERIAL_SPD 115200  // Set debug bitrate between 9600-115200 bps (default: 9600)
+
+// Calibration settings
+//#define CAL_TIMEOUT  8000  // Set auto-accept timout in ms for calibration (default: 5000)
+//#define CAL_CHANNEL  3  // Set which channel can trigger calibration on boot (default: 3 or 1)
+//#define CAL_DISABLE  // Uncommenting this line causes the calibration to be disabled (***)
+// *** when calibration disabled, do not forget to set stick center and halfway below!
+
+// Joystick settings, trim, etc
+//#define STICK_CENTER 1500  // Configure custom stick center value (disables calibration! default: 1500)
+//#define STICK_HALFWAY 500  // Define custom halfway value (disables calibration! default: 500)
+//#define THRESHOLD 100  // Customize channel value detection threshold (disables calibration! default: 100)
+//#define FUTABA  // Futaba PPM fix (disables calibration!)
+
+// End of Configuration options
+```
 
 ## Debug
-There is a ```DEBUG_ENABLE``` option available in the source file. When it is compiled with this flag set to ```TRUE```, then debug information will be printed to terminal. While Debug-mode is enabled there is no virtual joystick on os, only terminal. One can observe here the raw input of the channels.
+There is a `SERIAL_DEBUG` option available in the source file. When the source code is compiled with this flag defined, then debug information will be printed to the serial terminal with `9600 bps` by default. This can be overridden with un-commenting the `SERIAL_SPD` line and setting a speed in bps. While Debug-mode is enabled there is no virtual joystick service, only the serial terminal. This is the default mode when the source being uploaded to a non '*Atmega 32u4*' board, like Nano or Uno.
