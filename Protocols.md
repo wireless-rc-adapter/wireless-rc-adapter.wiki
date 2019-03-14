@@ -9,8 +9,8 @@ Pulse-width modulation is a method of reducing the average power delivered by an
 ## PPM
 ![Pulse Position Modulated example signal](img/ppm.png)
 
-Pulse-position modulation is a form of signal modulation in which M message bits are encoded by transmitting a single pulse in one of 2^M^ possible required time shifts. This is repeated every T seconds, such that the transmitted bit rate is M/T bits per second. 
-<h6 style='text-align:right;font-style:italic;'>(source: <a href='https://en.wikipedia.org/wiki/Pulse-position_modulation'>wikipedia</a>)</h6>
+Pulse-position modulation is a form of signal modulation in which M message bits are encoded by transmitting a single pulse in one of 2^M possible required time shifts. This is repeated every T seconds, such that the transmitted bit rate is M/T bits per second. 
+###### *(source: [wikipedia](https://en.wikipedia.org/wiki/Pulse-position_modulation))*
 
 ---
 > **🚧 More protocols are about to come soon, like SBUS, IBUS, PCM, FHSS!**
